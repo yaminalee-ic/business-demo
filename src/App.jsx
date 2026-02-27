@@ -1,3 +1,5 @@
+import { Analytics } from "@vercel/analytics/react";
+
 export default function App() {
   return (
     <div>
@@ -60,6 +62,7 @@ export default function App() {
         <a href="https://wa.me/923259388131"><button>Order Now on WhatsApp</button></a>
       </section>
 
+      <Analytics />
     </div>
   );
 }
